@@ -1,0 +1,11 @@
+streamlit==1.56.0
+numpy==1.26.4
+Pillow==11.0.0
+tensorflow==2.16.1
+scipy==1.14.1
+PyWavelets==1.8.0
+librosa==0.10.2.post1
+statsmodels==0.14.4
+antropy==0.1.9
+joblib==1.4.2
+scikit-learn==1.4.2
