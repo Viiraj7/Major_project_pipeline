@@ -1,3 +1,35 @@
+# Virtual Environment
 .venv/
+
+# Python Cache
 __pycache__/
 *.pyc
+
+# Streamlit
+.streamlit/
+
+# Outputs / Generated Files
+outputs/
+archive (1)/
+
+# Audio / Image Generated Artifacts
+*.wav
+*.png
+*.csv
+
+# Logs
+*.log
+
+# OS Files
+.DS_Store
+Thumbs.db
+
+# Optional Large Model Files
+# Uncomment later if repo becomes too large
+
+# *.keras
+# *.pkl
+# *.joblib
+
+# Database Cache
+database/audio_index.pkl
