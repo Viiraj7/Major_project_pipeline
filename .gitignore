@@ -1,22 +1,3 @@
-# Environments
 .venv/
-env/
-venv/
-
-# Python Compiled Files (Important!)
 __pycache__/
 *.pyc
-
-# Ignore Model Weights (Everywhere)
-*.keras
-*.pkl
-*.h5
-
-# Project Specifics
-.DS_Store
-*.egg-info/
-
-# Data and Logs
-data/
-datasets/
-*.log
